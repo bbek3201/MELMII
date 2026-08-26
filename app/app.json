@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "MELMII",
+    "slug": "melmii",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "mn.melmii.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "MELMII камерыг ашиглан таны эргэн тойрныг тайлбарладаг тул камер ашиглах зөвшөөрөл шаардлагатай.",
+        "NSMicrophoneUsageDescription": "MELMII таны асуултыг дуут байдлаар авахын тулд микрофон ашиглах зөвшөөрөл шаардлагатай.",
+        "NSLocationWhenInUseUsageDescription": "Зөвхөн таныг Тусламж (SOS) товч дарсан үед байршлыг тусламжийн мессежид оруулахын тулд ашиглана.",
+        "UIBackgroundModes": []
+      }
+    },
+    "android": {
+      "package": "mn.melmii.app",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "MELMII камерыг ашиглан таны эргэн тойрныг тайлбарладаг тул камер ашиглах зөвшөөрөл шаардлагатай."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "MELMII таны асуултыг дуут байдлаар авахын тулд микрофон ашиглах зөвшөөрөл шаардлагатай."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Зөвхөн таныг Тусламж (SOS) товч дарсан үед байршлыг тусламжийн мессежид оруулахын тулд ашиглана."
+        }
+      ]
+    ]
+  }
+}

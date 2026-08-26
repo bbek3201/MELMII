@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.local
+
+# Expo
+app/.expo/
+app/dist/
+app/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Next.js
+server/.next/
+server/out/
+
+# Downloaded dev binary (cloudflared), see README "Утас өөр Wi-Fi дээр байх үед"
+tools/cloudflared
+
+# OS
+.DS_Store

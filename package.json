@@ -1,0 +1,14 @@
+{
+  "name": "melmii",
+  "private": true,
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "key": "npm --prefix server run key --",
+    "tunnel": "./tools/cloudflared tunnel --url http://localhost:4000",
+    "app": "npm --prefix app run start -- --tunnel",
+    "app:clear": "npm --prefix app run start -- --tunnel -c",
+    "app:android": "npm --prefix app run android",
+    "app:ios": "npm --prefix app run ios",
+    "install:all": "npm --prefix server install && npm --prefix app install"
+  }
+}
